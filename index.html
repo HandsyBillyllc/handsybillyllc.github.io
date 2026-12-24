@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HandsyBillyllc</title>
+<meta name="description" content="Handsy Billy LLC — protection, investigation, education, bartending, and distilling services.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#07152b;color:#fff;font-family:Georgia,"Times New Roman",serif}
+a{color:#fff;text-decoration:none}
+a:hover{text-decoration:underline}
+.site-header{height:80px;display:flex;align-items:flex-start;gap:10px;position:relative;z-index:2}
+.logo{width:188px;height:80px;object-fit:cover;display:block}
+.nav{display:flex;flex-direction:column;gap:1px;padding-top:8px;font-size:17px;line-height:1.05}
+.hero{min-height:calc(100vh - 80px);display:grid;grid-template-columns:minmax(0,1fr) 35%;background:linear-gradient(90deg,rgba(3,15,36,.42),rgba(3,15,36,.08)),url("assets/mountains.png") center center/cover no-repeat}
+.hero-copy{padding:55px 24px 70px 32px}
+h1{font-size:clamp(48px,7.5vw,82px);font-weight:400;line-height:1.05;letter-spacing:-2px;margin:0 0 30px;text-shadow:0 2px 8px #06152b}
+.tagline{font-size:clamp(20px,2.5vw,25px);line-height:1.18;max-width:510px;text-shadow:0 2px 7px #06152b}
+.hero-portrait{width:100%;height:425px;object-fit:cover;object-position:center 25%;display:block}
+.bottom-nav{display:flex;flex-direction:column;gap:1px;padding:10px 0 28px 45.5%;font-size:17px;line-height:1.05;background:linear-gradient(transparent,rgba(0,0,0,.38))}
+.contact{padding:35px 20px;text-align:center;background:#07152b}
+@media(max-width:700px){
+ .site-header{height:78px}.logo{width:145px;height:78px}.nav{font-size:15px}
+ .hero{min-height:auto;grid-template-columns:1fr}
+ .hero-copy{padding:38px 22px 30px}
+ h1{font-size:clamp(43px,12vw,64px)}
+ .hero-portrait{height:auto;max-height:520px;object-position:center 25%}
+ .bottom-nav{padding:18px 22px 28px}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+ <a href="index.html"><img class="logo" src="assets/logo.png" alt="Handsy Billy LLC logo"></a>
+ <nav class="nav" aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact &amp; Jobs</a>
+ </nav>
+</header>
+<main>
+ <section class="hero" id="home">
+  <div class="hero-copy">
+   <h1>HandsyBillyllc</h1>
+   <p class="tagline">Expertise protection, investigation,<br>education, bartending, and<br>distilling services</p>
+  </div>
+  <img class="hero-portrait" src="assets/portrait.png" alt="Handsy Billy LLC portrait">
+ </section>
+ <section class="contact" id="contact"><h2>Contact &amp; Jobs</h2><p>Get in touch with Handsy Billy LLC to learn more about our services and opportunities.</p></section>
+</main>
+<nav class="bottom-nav" aria-label="Footer navigation">
+ <a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact &amp; Jobs</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact &amp; Jobs | HandsyBillyllc</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#160d08;color:#fff;font-family:Georgia,"Times New Roman",serif}
+a{color:#fff;text-decoration:none}a:hover{text-decoration:underline;color:#d8bd8b}
+.page{position:relative;width:min(100%,1600px);aspect-ratio:16/9;min-height:650px;margin:0 auto;overflow:hidden;
+background:linear-gradient(rgba(0,0,0,.23),rgba(0,0,0,.32)),url("assets/bar-background.jpg") center/100% 100% no-repeat}
+.site-header{position:absolute;inset:0 auto auto 0;width:100%;height:21.8%;display:flex;align-items:flex-start;z-index:2}
+.logo{width:18.4%;height:100%;object-fit:contain;background:rgba(0,0,0,.28)}
+.nav{display:flex;flex-direction:column;padding:1% 0 0 1%;font-size:clamp(12px,1.65vw,24px);line-height:1.05}
+h1{position:absolute;left:38%;top:5%;margin:0;font-size:clamp(34px,5vw,74px);font-weight:400;white-space:nowrap;text-shadow:0 2px 5px #000}
+.contact-line{position:absolute;left:32%;top:21.8%;width:66%;margin:0;text-align:center;font-size:clamp(11px,1.5vw,22px);white-space:nowrap;text-shadow:0 2px 4px #000}
+.contact-line a{color:#22c5d0;text-decoration:underline}
+.service{position:absolute;margin:0;font-size:clamp(10px,1.52vw,22px);line-height:1.13;text-shadow:0 2px 4px #000}
+.service p{margin:0}
+.photo{position:absolute;object-fit:cover;display:block}
+.bodyguard{left:3.8%;top:28.5%;width:27.5%}
+.bodyguard-photo{left:33.5%;top:24%;width:11.3%;height:35.5%}
+.detective{left:50.8%;top:28.5%;width:26%}
+.detective-photo{left:82.8%;top:27.5%;width:11.5%;height:39%}
+.tutor{left:3.8%;top:65%;width:25.5%}
+.tutor-photo{left:33%;top:63.5%;width:10%;height:31%}
+.bar{left:53%;top:64.5%;width:26%}
+.bar-photo{left:80.3%;top:59%;width:14.7%;height:46%}
+.bottom-nav{position:absolute;left:45.5%;top:85%;display:flex;flex-direction:column;font-size:clamp(12px,1.65vw,24px);line-height:1.05;text-shadow:0 2px 4px #000}
+@media(max-width:700px){
+ .page{width:100%;aspect-ratio:auto;min-height:1050px;background-size:cover;background-position:center}
+ .site-header{height:100px}.logo{width:145px;height:90px}.nav{font-size:15px;padding-top:8px}
+ h1{left:5%;top:110px;font-size:clamp(38px,10vw,58px)}
+ .contact-line{left:5%;top:185px;width:90%;white-space:normal;font-size:15px}
+ .service{font-size:16px;line-height:1.2;width:54%}
+ .bodyguard{left:5%;top:250px}.bodyguard-photo{left:64%;top:250px;width:30%;height:180px}
+ .detective{left:5%;top:455px}.detective-photo{left:64%;top:455px;width:30%;height:180px}
+ .tutor{left:5%;top:660px}.tutor-photo{left:64%;top:660px;width:30%;height:180px}
+ .bar{left:5%;top:865px}.bar-photo{left:64%;top:865px;width:30%;height:165px}
+ .bottom-nav{left:5%;top:1025px;flex-direction:row;gap:18px;font-size:15px}
+}
+</style>
+</head>
+<body>
+<main class="page">
+ <header class="site-header">
+  <a href="index.html"><img class="logo" src="assets/logo.png" alt="Handsy Billy LLC logo"></a>
+  <nav class="nav" aria-label="Main navigation">
+   <a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact &amp; Jobs</a>
+  </nav>
+ </header>
+ <h1>Contact &amp; Jobs</h1>
+ <p class="contact-line">Number: (420) 069-8008&nbsp; Email: <a href="mailto:letsgethandsy@smokinhotmail.net">letsgethandsy@smokinhotmail.net</a> ;)</p>
+ <section class="service bodyguard"><p>Are you partaking in risky business and need someone to have your back? With his background of fighting and mastery of multiple combat disciplines Billy’s your man (guard dog included).<br>Rate: $4,000/hr</p></section>
+ <img class="photo bodyguard-photo" src="assets/bodyguard-photo.jpg" alt="Billy with a small dog">
+ <section class="service detective"><p>Has someone stolen something or someone dear to you? Billy is just the man to track them down with is sharp mind and brilliant observation skills.<br>Rate: $250,000 a case</p></section>
+ <img class="photo detective-photo" src="assets/detective-photo.jpg" alt="Billy smiling">
+ <section class="service tutor"><p>Billy has spent his life teaching himself every subject from math, to science, to history, to brain surgery and serves as an excellent teacher of any kid at any age.<br>Rate: A college tuition</p></section>
+ <img class="photo tutor-photo" src="assets/tutor-photo.jpg" alt="Billy in a strongman costume">
+ <section class="service bar"><p>Need to blow off some steam after a long day at work? Come down to Billy’s Los Dos Hermanos Alcoholicos bar for a refreshing drink.<br>Rate: See menu at the bar idiot</p></section>
+ <img class="photo bar-photo" src="assets/bar-photo.jpg" alt="Billy with a green parrot">
+ <nav class="bottom-nav" aria-label="Footer navigation">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact &amp; Jobs</a>
+ </nav>
+</main>
+</body>
+</html>
