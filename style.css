@@ -1,0 +1,169 @@
+/* Re-creation of the supplied Contact & Jobs PDF.
+   The 720 x 405 reference page is kept as a 16:9 canvas.
+   Percent-based positioning scales the design together on smaller screens. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #160d08;
+}
+
+body {
+  color: #fff;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.page {
+  position: relative;
+  width: min(100vw, 1600px);
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  background-image: url("assets/bar-background.jpg");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-shadow: 0 1px 3px #000, 1px 1px 2px #000;
+}
+
+.logo {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 18.395%;
+  height: 21.802%;
+  object-fit: fill;
+}
+
+.nav {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: clamp(8px, 1.67vw, 24px);
+  line-height: 1.02;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav a:hover, .nav a:focus-visible {
+  color: #d6b47a;
+  text-decoration: underline;
+}
+
+.nav-top {
+  left: 19.33%;
+  top: 2.25%;
+}
+
+h1 {
+  position: absolute;
+  left: 38.33%;
+  top: 6.2%;
+  margin: 0;
+  white-space: nowrap;
+  font-size: clamp(23px, 5.1vw, 74px);
+  line-height: 1;
+  font-weight: 400;
+}
+
+.contact-line {
+  position: absolute;
+  left: 36.3%;
+  top: 21.85%;
+  width: 61%;
+  margin: 0;
+  white-space: nowrap;
+  text-align: center;
+  font-size: clamp(8px, 1.57vw, 23px);
+}
+
+.contact-line a {
+  color: #00a9b9;
+  text-decoration: underline;
+}
+
+.service {
+  position: absolute;
+  margin: 0;
+  font-size: clamp(8px, 1.58vw, 23px);
+  line-height: 1.13;
+}
+
+.service p { margin: 0; }
+
+.bodyguard {
+  left: 3.875%;
+  top: 28.74%;
+  width: 27.3%;
+}
+
+.bodyguard-photo {
+  left: 33.55%;
+  top: 23.96%;
+  width: 11.23%;
+  height: 35.5%;
+}
+
+.detective {
+  left: 50.94%;
+  top: 28.74%;
+  width: 25.6%;
+}
+
+.detective-photo {
+  left: 82.91%;
+  top: 27.44%;
+  width: 11.23%;
+  height: 39.2%;
+}
+
+.tutor {
+  left: 3.875%;
+  top: 64.96%;
+  width: 25.4%;
+}
+
+.tutor-photo {
+  left: 33.07%;
+  top: 63.42%;
+  width: 9.86%;
+  height: 31.17%;
+}
+
+.bar {
+  left: 53.14%;
+  top: 64.42%;
+  width: 26%;
+}
+
+.bar-photo {
+  left: 80.31%;
+  top: 58.81%;
+  width: 14.63%;
+  height: 46.25%;
+}
+
+.photo {
+  position: absolute;
+  display: block;
+  object-fit: fill;
+}
+
+.nav-bottom {
+  left: 45.55%;
+  top: 85.2%;
+}
+
+/* Keep the original composition intact on narrow screens by scaling the
+   16:9 artwork as one canvas rather than rearranging its elements. */
+@media (max-width: 600px) {
+  .page {
+    width: 100vw;
+    min-width: 360px;
+  }
+}
